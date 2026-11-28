@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "0.84.4",
+  "lastChangelogVersion": "1.7.0",
   "defaultProvider": "openai",
   "defaultModel": "gpt-5.6-luna",
   "defaultThinkingLevel": "low",
@@ -164,7 +164,6 @@
   },
   "enableSkillCommands": true,
   "collapseChangelog": true,
-  "showCacheMissNotices": true,
   "enableInstallTelemetry": false,
   "defaultProjectTrust": "ask",
   "tuiMode": "regular",
@@ -199,6 +198,7 @@
     "-skills/rtfm/SKILL.md"
   ],
   "extensions": [
+    "-builtin:mcp",
     "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/bookmark.ts",
     "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/custom-compaction.ts",
     "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/custom-header.ts",
