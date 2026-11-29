@@ -12,7 +12,7 @@
   "treeFilterMode": "no-tools",
   "theme": "light/dark",
   "enabledModels": [
-    "unsloth/Qwen3.5-4B-GGUF:Q4_K_S",
+    "unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
     "openrouter/qwen/qwen3.8-27b",
     "openai/gpt-6.1-terra",
     "openai/gpt-6.1-sol",
