@@ -27,11 +27,22 @@
     },
     "bash": {
       "*": "allow",
+
+
+      //// BEGIN amosblomqvist/bash-guard
+      // see https://github.com/amosblomqvist/pi-config/blob/main/extensions/bash-guard/index.ts
+      // manually 'converted' to rules for pi-permission-system; potentially not as complete as the original
+
+      // rm/rmdir/unlink
       "rm *": "ask",
       "rm -rf *": "deny",
       "rmdir *": "ask",
       "unlink *": "ask",
+
+      // find -delete
       "find * -delete *": "ask",
+
+      // git reads
       "git *": "ask",
       "git blame *": "allow",
       "git branch": "allow",
@@ -42,8 +53,16 @@
       "git remote -v": "allow",
       "git show *": "allow",
       "git status *": "allow",
+
+      // truncate
       "truncate *": "ask",
+
+      // dd of=
       "dd *": "ask",
+
+      // Disk / volume management (prompt aggressively; high risk)
+      // Linux: mkfs.*, wipefs, parted, fdisk, gdisk/sgdisk, lsblk, cryptsetup, LVM tools, zpool
+      // macOS: diskutil, hdiutil, gpt, newfs_*, asr
       "mkfs*": "deny",
       "newfs_*": "deny",
       "wipefs *": "deny",
@@ -62,18 +81,26 @@
       "vgcreate *": "deny",
       "lvcreate *": "deny",
       "zpool *": "deny",
+
+      // chmod/chown recursive
       "chmod * -R *": "ask",
       "chmod * --recursive *": "ask",
       "chown * -R *": "ask",
       "chown * --recursive *": "ask",
+
+      // mv/cp overwriting
       "mv * -f *": "ask",
       "mv * --force *": "ask",
       "cp * -f *": "ask",
       "cp * --force *": "ask",
+
+      // sed/perl in-place
       "sed -i *": "ask",
       "sed --in-place *": "ask",
       "perl -i *": "ask",
       "perl -pi *": "ask",
+
+      // kill/shutdown/systemctl
       "kill *": "ask",
       "kill * -9 *": "deny",
       "pkill *": "ask",
@@ -83,12 +110,19 @@
       "reboot *": "deny",
       "shutdown *": "deny",
       "systemctl *": "ask",
+
+      // Remote execution patterns
       "curl * | *": "deny",
       "wget * | *": "deny",
+
+      // Infra deletes
       "kubectl delete *": "deny",
       "terraform destroy *": "deny",
       "aws s3 rm * --recursive *": "deny",
       "gcloud * delete *": "deny",
+
+      //// END amosblomqvist/bash-guard
+
 
       // allow opening URLs
       "xdg-open 'http://127.0.0.1:*/*'": "allow",
