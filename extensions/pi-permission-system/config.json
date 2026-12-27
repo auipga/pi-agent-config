@@ -17,7 +17,8 @@
         "action": "deny",
         "reason": "create and use your own, private `./tmp_ABC456/` in the cwd."
       },
-      "~/.ssh/*": "deny"
+      "~/.ssh/*": "deny",
+      "/below-here-is-not-yet-confirmed": "deny"
     },
     "read": {
       "*": "allow",
@@ -27,7 +28,8 @@
       "*": "ask",
       ".git/*": "deny",
       "*.lock": "deny",
-      "/nix/*": "deny"
+      "/nix/*": "deny",
+      "/below-here-is-not-yet-confirmed": "deny"
     },
     "bash": {
       "*": "allow",
