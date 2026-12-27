@@ -1,3 +1,5 @@
+// .pi/extensions/pi-permission-system/config.json
+// [[ LOCAL pi-agent-config ]]
 {
   "$schema": "../../../../../../git/gotgenes/pi-packages/packages/pi-permission-system/schemas/permissions.schema.json",
   "permission": {
@@ -50,3 +52,4 @@
     }
   }
 }
+// vim: ft=jsonc
