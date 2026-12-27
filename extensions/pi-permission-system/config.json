@@ -33,9 +33,13 @@
       // see https://github.com/amosblomqvist/pi-config/blob/main/extensions/bash-guard/index.ts
       // manually 'converted' to rules for pi-permission-system; potentially not as complete as the original
 
+      // sudo
+      "sudo *": "ask",
+
       // rm/rmdir/unlink
       "rm *": "ask",
       "rm -rf *": "deny",
+      "rm -Rf *": "deny",
       "rmdir *": "ask",
       "unlink *": "ask",
 
