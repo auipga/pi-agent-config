@@ -5,11 +5,11 @@
 
   // Runtime Knobs
   // https://github.com/gotgenes/pi-packages/blob/main/packages/pi-permission-system/docs/configuration.md#runtime-knobs
-  "debugLog": true,
-  "permissionReviewLog": true,
-  "promptNotifications": [ "bell", "osc9", "osc777" ],
-  "doublePressToConfirm": true,
-  "promptTimeoutMs": 600000,
+  "debugLog": true, // default: false
+  "permissionReviewLog": true, // default: true
+  "promptNotifications": [ "bell", "osc9", "osc777" ], // default: []
+  "doublePressToConfirm": true, // default: true
+  "promptTimeoutMs": 600000, // default: unset (no timeout)
 
   "permission": {
     "*": "ask",                              // universal fallback
