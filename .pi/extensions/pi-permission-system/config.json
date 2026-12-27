@@ -4,7 +4,7 @@
     "path": {
       "*": "allow",
       "auth.json": "deny",
-      "sessions/*": "deny",
+      "sessions/*": "ask",
       "/below-here-is-not-yet-confirmed": "deny"
     },
     "write": {
