@@ -39,6 +39,8 @@
     },
     "external_directory": {
       "~/git/*": "deny",
+
+      // allow extension dirs
       "~/git/amosblomqvist/pi-config/*": "allow",
       "~/git/amosblomqvist/pi-subagents/*": "allow",
       "~/git/badlogic/pi-skills/*": "allow",
@@ -47,6 +49,7 @@
       "~/git/gotgenes/pi-packages/*": "allow",
       "~/git/mattpocock/skills/*": "allow",
       "~/git/tmustier/pi-extensions/*": "allow",
+
 
       "/below-here-is-not-yet-confirmed": "deny"
     }
