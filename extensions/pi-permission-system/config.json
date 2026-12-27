@@ -104,7 +104,6 @@
     },
     "external_directory": {
       "*": "deny",
-      "/nix/*": "allow",
       "/tmp": {
         "action": "deny",
         "reason": "create and use your own, private `./tmp_ABC456/` in the cwd."
