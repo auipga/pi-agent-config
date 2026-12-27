@@ -12,7 +12,6 @@
       "*.env.example": "allow",
       ".git/objects/*": "deny",
       ".git/logs/*": "deny",
-      "~/.ssh/*": "deny",
       "/below-here-is-not-yet-confirmed": "deny"
     },
     "read": {
@@ -23,7 +22,6 @@
       "*": "ask",
       ".git/*": "deny",
       "*.lock": "deny",
-      "/nix/*": "deny",
       "/below-here-is-not-yet-confirmed": "deny"
     },
     "bash": {
