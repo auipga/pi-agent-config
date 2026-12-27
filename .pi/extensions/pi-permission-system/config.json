@@ -44,7 +44,6 @@
       "~/git/amosblomqvist/pi-config/*": "allow",
       "~/git/amosblomqvist/pi-subagents/*": "allow",
       "~/git/badlogic/pi-skills/*": "allow",
-      "~/git/benithors/skills/*": "allow",
       "~/git/earendil-works/pi-mono/*": "allow",
       "~/git/gotgenes/pi-packages/*": "allow",
       "~/git/mattpocock/skills/*": "allow",

@@ -148,7 +148,6 @@
     "external_directory_read": {
       // allow skill dirs
       "~/git/amosblomqvist/pi-subagents/agents/*": "allow",
-      "~/git/benithors/skills/skills/*": "allow",
       "~/git/mattpocock/skills/skills/*": "allow",
       "~/git/tmustier/pi-extensions/extending-pi/*": "allow",
 

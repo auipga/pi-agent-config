@@ -10,7 +10,6 @@ Look into the local checkouts when answering questions about them.
 
   - https://github.com/amosblomqvist/pi-config
   - https://github.com/badlogic/pi-skills
-  - https://github.com/benithors/skills
   - https://github.com/earendil-works/pi-mono
   - https://github.com/gotgenes/pi-packages
   - https://github.com/mattpocock/skills
