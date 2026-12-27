@@ -29,6 +29,12 @@
       "git -C *": "allow",
       "/below-here-is-not-yet-confirmed": "deny"
     },
+    "external_directory_read": {
+      "/below-here-is-not-yet-confirmed": "deny"
+    },
+    "external_directory_write": {
+      "/below-here-is-not-yet-confirmed": "deny"
+    },
     "external_directory": {
       "/home/deck/git/*": "deny",
       "/home/deck/git/amosblomqvist/pi-config/*": "allow",

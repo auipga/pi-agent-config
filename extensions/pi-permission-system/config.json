@@ -97,6 +97,12 @@
       "xdg-open 'http://localhost:*/*'": "allow",
       "xdg-open 'https://github.com/*'": "allow"
     },
+    "external_directory_read": {
+      "/below-here-is-not-yet-confirmed": "deny"
+    },
+    "external_directory_write": {
+      "/below-here-is-not-yet-confirmed": "deny"
+    },
     "external_directory": {
       "*": "deny",
       "/home/deck/git/amosblomqvist/pi-subagents/agents/*": "allow",
