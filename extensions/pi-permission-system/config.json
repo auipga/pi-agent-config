@@ -28,6 +28,17 @@
     "bash": {
       "*": "allow",
 
+      // git reads
+      "git blame *": "allow",
+      "git branch": "allow",
+      "git diff *": "allow",
+      "git log *": "allow",
+      "git ls-files *": "allow",
+      "git ls-tree *": "allow",
+      "git remote -v": "allow",
+      "git show *": "allow",
+      "git status *": "allow",
+
 
       //// BEGIN amosblomqvist/bash-guard
       // see https://github.com/amosblomqvist/pi-config/blob/main/extensions/bash-guard/index.ts
@@ -46,17 +57,7 @@
       // find -delete
       "find * -delete *": "ask",
 
-      // git reads
       "git *": "ask",
-      "git blame *": "allow",
-      "git branch": "allow",
-      "git diff *": "allow",
-      "git log *": "allow",
-      "git ls-files *": "allow",
-      "git ls-tree *": "allow",
-      "git remote -v": "allow",
-      "git show *": "allow",
-      "git status *": "allow",
 
       // truncate
       "truncate *": "ask",
