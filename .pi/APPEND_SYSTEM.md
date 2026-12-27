@@ -9,7 +9,7 @@ Example: `~/git/mattpocock/skills/`.
 Look into the local checkouts when answering questions about them.
 
   - https://github.com/amosblomqvist/pi-config
-  - https://github.com/earendil-works/pi-mono
+  - https://github.com/earendil-works/pi
   - https://github.com/gotgenes/pi-packages
   - https://github.com/mattpocock/skills
 

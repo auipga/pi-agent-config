@@ -21,7 +21,7 @@ permission:
     "*": deny
 ---
 
-Source: ~/git/earendil-works/pi-mono/
+Source: ~/git/earendil-works/pi/
 `cd` into the folder.
 
 ## Update Source

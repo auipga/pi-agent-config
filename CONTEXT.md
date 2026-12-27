@@ -24,7 +24,7 @@ Top-level layout:
 - `sessions/`, `tmp/`: runtime or scratch data.
 - `git/`, `npm/`: vendored extension sources handled by `pi install` and `pi remove`.
 - `settings.json` stores include paths of packages, extensions, skills, prompts and themes
-- `presets.json`: configuration for `~/git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/preset.ts` example extension.
+- `presets.json`: configuration for `~/git/earendil-works/pi/packages/coding-agent/examples/extensions/preset.ts` example extension.
 - `models-store.json`, `usage-extension-cache.json`: runtime/state, not informative.
 
 ## Notes / Gotchas
