@@ -57,7 +57,18 @@
       // find -delete
       "find * -delete *": "ask",
 
+      // git operations (prompt on ANY git command)
       "git *": "ask",
+      "git rm *": "ask",
+      "git clean * -f *": "ask",
+      "git clean * -d *": "ask",
+      "git clean * -x *": "ask",
+      "git reset * --hard *": "ask",
+      "git checkout *": "ask",
+      "git restore *": "ask",
+      "git push *": "ask",
+      "git reflog * expire *": "ask",
+      "git gc * --prune *": "ask",
 
       // truncate
       "truncate *": "ask",
