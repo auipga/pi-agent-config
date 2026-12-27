@@ -2,8 +2,15 @@
 // [[ GLOBAL ]]
 {
   "$schema": "../../../../../git/gotgenes/pi-packages/packages/pi-permission-system/schemas/permissions.schema.json",
+
+  // Runtime Knobs
+  // https://github.com/gotgenes/pi-packages/blob/main/packages/pi-permission-system/docs/configuration.md#runtime-knobs
   "debugLog": true,
   "permissionReviewLog": true,
+  "promptNotifications": [ "bell", "osc9", "osc777" ],
+  "doublePressToConfirm": true,
+  "promptTimeoutMs": 600000,
+
   "permission": {
     "*": "ask",                              // universal fallback
     "path": {
