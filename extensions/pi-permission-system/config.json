@@ -12,11 +12,6 @@
       "*.env.example": "allow",
       ".git/objects/*": "deny",
       ".git/logs/*": "deny",
-      "/TODO.nix/*": "allow",
-      "/tmp/*": {
-        "action": "deny",
-        "reason": "create and use your own, private `./tmp_ABC456/` in the cwd."
-      },
       "~/.ssh/*": "deny",
       "/below-here-is-not-yet-confirmed": "deny"
     },
