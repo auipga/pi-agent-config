@@ -149,7 +149,6 @@
       // allow skill dirs
       "~/git/amosblomqvist/pi-subagents/agents/*": "allow",
       "~/git/mattpocock/skills/skills/*": "allow",
-      "~/git/tmustier/pi-extensions/extending-pi/*": "allow",
 
       "/below-here-is-not-yet-confirmed": "deny"
     },

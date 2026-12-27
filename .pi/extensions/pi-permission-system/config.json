@@ -46,7 +46,6 @@
       "~/git/earendil-works/pi-mono/*": "allow",
       "~/git/gotgenes/pi-packages/*": "allow",
       "~/git/mattpocock/skills/*": "allow",
-      "~/git/tmustier/pi-extensions/*": "allow",
 
 
       "/below-here-is-not-yet-confirmed": "deny"

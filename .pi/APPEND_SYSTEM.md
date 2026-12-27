@@ -12,7 +12,6 @@ Look into the local checkouts when answering questions about them.
   - https://github.com/earendil-works/pi-mono
   - https://github.com/gotgenes/pi-packages
   - https://github.com/mattpocock/skills
-  - https://github.com/tmustier/pi-extensions
 
 ## Agent skills
 
