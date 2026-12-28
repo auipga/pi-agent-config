@@ -64,6 +64,12 @@
     "npm:@gotgenes/pi-subagents-worktrees",
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:@tmustier/pi-raw-paste",
+    "npm:@tmustier/pi-session-recap",
+    "npm:@tmustier/pi-code-actions",
+    "npm:@tmustier/pi-files-widget",
+    "npm:@tmustier/pi-usage-extension",
+    "npm:pi-mono-usage",
+    "npm:pi-token-speed",
     "npm:pi-wakatime"
   ],
   "terminal": {
