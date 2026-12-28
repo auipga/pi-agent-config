@@ -13,18 +13,7 @@
   "theme": "light/dark",
   "enabledModels": [
     "llama.cpp/unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
-    "openrouter/qwen/qwen3.8-27b",
-    "openai/gpt-6.1-terra",
-    "openai/gpt-6.1-sol",
-    "openai/gpt-6.2-sol",
-    "openai/gpt-6.2-astra",
-    "anthropic/claude-haiku-4-5",
-    "anthropic/claude-sonnet-5-5",
-    "anthropic/claude-opus-5-5",
-    "anthropic/claude-fable-5-2",
-    "openrouter/google/gemini-3.5-flash",
-    "openrouter/google/gemini-3.7-flash",
-    "minimax/MiniMax-M2.7"
+    "openai/gpt-6.2-sol"
   ],
   "autocompleteMaxVisible": 20,
   "steeringMode": "one-at-a-time",
