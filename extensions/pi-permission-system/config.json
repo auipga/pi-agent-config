@@ -234,6 +234,9 @@
       "xdg-open 'http://localhost:*/*'": "allow",
       "xdg-open 'https://github.com/*'": "allow",
 
+      // other safe git commands
+      "git grep *": "allow",
+
       //// END my custom rules
 
 
