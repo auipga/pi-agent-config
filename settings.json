@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.12.0",
   "defaultProvider": "openai",
   "defaultModel": "gpt-6.2-sol",
   "defaultThinkingLevel": "low",
@@ -10,7 +10,8 @@
   "quietStartup": true,
   "doubleEscapeAction": "tree",
   "treeFilterMode": "no-tools",
-  "theme": "light/dark",
+  "theme": "system",
+  "terminalThemePrevious": "light/dark",
   "enabledModels": [
     "llama.cpp/unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
     "openai/gpt-6.2-sol"
@@ -212,5 +213,28 @@
   "prompts": [
     "-../../git/benithors/skills/prompts/security-audit.md",
     "+prompts/update-pi.md"
-  ]
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "58.1.1",
+    "{\"source\":\"npm:@gotgenes/pi-subagents\",\"scope\":\"user\"}": "27.0.0",
+    "{\"source\":\"npm:@gotgenes/pi-subagents-worktrees\",\"scope\":\"user\"}": "0.3.3",
+    "{\"source\":\"npm:@tmustier/pi-usage-extension\",\"scope\":\"user\"}": "0.11.0",
+    "{\"source\":\"npm:@tmustier/pi-raw-paste\",\"scope\":\"user\"}": "0.1.3",
+    "{\"source\":\"npm:@tmustier/pi-code-actions\",\"scope\":\"user\"}": "0.1.6",
+    "{\"source\":\"npm:@tmustier/pi-files-widget\",\"scope\":\"user\"}": "0.2.5",
+    "{\"source\":\"npm:pi-claude-code-ui\",\"scope\":\"user\"}": "1.0.114",
+    "{\"source\":\"npm:pi-mono-usage\",\"scope\":\"user\"}": "0.2.0"
+  },
+  "sessionShareDestination": "auto",
+  "httpIdleTimeoutMs": 300000,
+  "markdown": {
+    "mermaid": "streaming"
+  },
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
+  },
+  "themeAdaptive": true
 }
