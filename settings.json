@@ -59,6 +59,11 @@
         "+skills/productivity/writing-for-agents/SKILL.md"
       ]
     },
+    "npm:@gotgenes/pi-permission-system",
+    "npm:@gotgenes/pi-subagents",
+    "npm:@gotgenes/pi-subagents-worktrees",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@tmustier/pi-raw-paste",
     "npm:pi-wakatime"
   ],
   "terminal": {
