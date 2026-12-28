@@ -4,6 +4,10 @@ auth.json
 .env
 .env.*
 
+# local permissions
+.pi/extensions/pi-permission-system/config.local.json
+extensions/pi-permission-system/config.local.json
+
 # hopefully remove it from ls, grep and find tools
 .git/
 
