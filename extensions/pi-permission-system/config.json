@@ -198,6 +198,35 @@
       //// END Read-Only Bash Command Allowlist
 
 
+      //// BEGIN very basic allowlist
+
+      // Output and constants
+      "echo *": "allow",
+      "printf *": "allow",
+      "true": "allow",
+      "false": "allow",
+
+      // Directory listing and search
+      "dir *": "allow",
+      "locate *": "allow",
+ 
+      // Structured data
+      "jq *": "allow",
+
+      // Text output and filtering
+      "bat *": "allow",
+      "cut *": "allow",
+      "sort *": "allow",
+      "uniq *": "allow",
+      "tr *": "allow",
+ 
+      // Date and time
+      "date *": "allow",
+      "cal *": "allow",
+
+      //// END very basic allowlist
+
+
       // allow opening URLs
       "xdg-open 'http://127.0.0.1:*/*'": "allow",
       "xdg-open 'http://localhost:*/*'": "allow",
