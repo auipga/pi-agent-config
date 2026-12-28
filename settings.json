@@ -20,7 +20,7 @@
   "steeringMode": "one-at-a-time",
   "packages": [
     {
-      "source": "../../git/mattpocock/skills",
+      "source": "../../git/mattpocock/skills/disabled",
       "skills": [
         "+skills/engineering/ask-matt/SKILL.md",
         "+skills/engineering/code-review/SKILL.md",
