@@ -59,24 +59,6 @@
       ]
     },
     {
-      "source": "../../git/gotgenes/pi-packages/packages/pi-permission-system",
-      "extensions": [
-        "+src/index.ts"
-      ]
-    },
-    {
-      "source": "../../git/gotgenes/pi-packages/packages/pi-subagents",
-      "extensions": [
-        "+src/index.ts"
-      ]
-    },
-    {
-      "source": "../../git/gotgenes/pi-packages/packages/pi-subagents-worktrees",
-      "extensions": [
-        "+src/index.ts"
-      ]
-    },
-    {
       "source": "npm:@juicesharp/rpiv-ask-user-question",
       "extensions": [
         "+index.ts"
@@ -150,58 +132,12 @@
     "countStrategy": "direct"
   },
   "skills": [
-    "-../../git/amosblomqvist/pi-config/skills/orchestrator/SKILL.md",
-    "-../../git/amosblomqvist/pi-config/skills/pdf-reader/SKILL.md",
-    "-../../git/amosblomqvist/pi-config/skills/reddit/SKILL.md",
-    "-../../git/amosblomqvist/pi-config/skills/stop-slop/SKILL.md",
-    "-../../git/badlogic/pi-skills/brave-search/SKILL.md",
-    "-../../git/badlogic/pi-skills/browser-tools/SKILL.md",
-    "-../../git/badlogic/pi-skills/gccli/SKILL.md",
-    "-../../git/badlogic/pi-skills/gdcli/SKILL.md",
-    "-../../git/badlogic/pi-skills/gmcli/SKILL.md",
-    "-../../git/badlogic/pi-skills/transcribe/SKILL.md",
-    "-../../git/badlogic/pi-skills/vscode/SKILL.md",
-    "-../../git/badlogic/pi-skills/youtube-transcript/SKILL.md",
-    "-../../git/benithors/skills/skills/agent-browser/SKILL.md",
-    "-../../git/benithors/skills/skills/autoreview/SKILL.md",
-    "../../git/benithors/skills/skills/brainstorm/SKILL.md",
-    "-../../git/benithors/skills/skills/create-cli/SKILL.md",
-    "-../../git/benithors/skills/skills/frontend-design/SKILL.md",
-    "../../git/tmustier/pi-extensions/extending-pi/SKILL.md",
-    "../../git/tmustier/pi-extensions/extending-pi/skill-creator/SKILL.md",
     "-skills/rtfm/SKILL.md"
   ],
   "extensions": [
     "-builtin:mcp",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/bookmark.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/custom-compaction.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/custom-header.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/inline-bash.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/input-transform.ts",
     "../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/interactive-shell.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/model-status.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/notify.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/permission-gate.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/preset.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/protected-paths.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/status-line.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/titlebar-spinner.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/todo.ts",
-    "-../../git/earendil-works/pi-mono/packages/coding-agent/examples/extensions/trigger-compact.ts",
-    "-../../git/amosblomqvist/pi-config/extensions/ask-user-question.ts",
-    "-../../git/amosblomqvist/pi-config/extensions/bash-guard/index.ts",
     "../../git/amosblomqvist/pi-config/extensions/context.ts",
-    "-../../git/amosblomqvist/pi-config/extensions/filechanges/index.ts",
-    "-../../git/amosblomqvist/pi-config/extensions/memory.ts",
-    "-../../git/amosblomqvist/pi-config/extensions/subagents/index.ts",
-    "../../git/amosblomqvist/pi-config/extensions/web-fetch/index.ts",
-    "-../../git/amosblomqvist/pi-config/extensions/web-search/index.ts",
-    "../../git/tmustier/pi-extensions/files-widget/index.ts",
-    "../../git/tmustier/pi-extensions/tab-status/tab-status.ts",
-    "../../git/tmustier/pi-extensions/usage-extension/index.ts",
-    "../../git/tmustier/pi-extensions/raw-paste/index.ts",
-    "../../git/tmustier/pi-extensions/code-actions/index.ts",
-    "../../git/tmustier/pi-extensions/session-recap/index.ts",
     "-extensions/manual-context-guard.ts",
     "+extensions/extension-header.ts",
     "+extensions/llama-footer.ts",
@@ -211,7 +147,6 @@
     "-themes/catppuccin-mocha.json"
   ],
   "prompts": [
-    "-../../git/benithors/skills/prompts/security-audit.md",
     "+prompts/update-pi.md"
   ],
   "extensionChangelogVersions": {
