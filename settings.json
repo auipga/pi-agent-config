@@ -20,51 +20,6 @@
   "steeringMode": "one-at-a-time",
   "packages": [
     {
-      "source": "git:github.com/MasuRii/pi-rtk-optimizer",
-      "extensions": [
-        "-index.ts"
-      ]
-    },
-    {
-      "source": "git:github.com/dheerapat/pi-token-stats",
-      "extensions": [
-        "+index.ts"
-      ]
-    },
-    {
-      "source": "git:github.com/badlogic/pi-telegram",
-      "extensions": [
-        "-index.ts"
-      ]
-    },
-    {
-      "source": "npm:pi-mono-usage",
-      "extensions": [
-        "+index.ts"
-      ]
-    },
-    {
-      "source": "git:github.com/MasuRii/pi-tool-display",
-      "extensions": [
-        "+index.ts"
-      ]
-    },
-    {
-      "source": "npm:@heyhuynhgiabuu/pi-diff",
-      "extensions": [
-        "-dist/index.js"
-      ],
-      "prompts": [
-        "-prompts/review-diff-agent.md"
-      ]
-    },
-    {
-      "source": "npm:@juicesharp/rpiv-ask-user-question",
-      "extensions": [
-        "+index.ts"
-      ]
-    },
-    {
       "source": "../../git/mattpocock/skills",
       "skills": [
         "+skills/engineering/ask-matt/SKILL.md",
@@ -102,12 +57,6 @@
         "-skills/productivity/to-questionnaire/SKILL.md",
         "+skills/productivity/wait-what/SKILL.md",
         "+skills/productivity/writing-for-agents/SKILL.md"
-      ]
-    },
-    {
-      "source": "npm:pi-token-speed",
-      "extensions": [
-        "-index.ts"
       ]
     },
     "npm:pi-wakatime"
